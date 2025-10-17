@@ -1,0 +1,38 @@
+[
+  {
+    "question": "¿Cómo preparo el suelo para hortalizas?",
+    "answer": "Retire malezas, incorpore 2–5 kg/m² de compost maduro, mejore drenaje con camas elevadas, pH 6–6.8 y riegue para asentar antes de sembrar."
+  },
+  {
+    "question": "¿Cuándo regar el tomate?",
+    "answer": "Mantenga humedad constante sin encharcar; riegue en la mañana; goteo recomendado; evite mojar follaje para reducir hongos."
+  },
+  {
+    "question": "¿Qué hacer contra pulgones?",
+    "answer": "Monitoree envés de hojas; promueva mariquitas; aplique jabón potásico o aceite agrícola en ataques leves; elimine brotes muy afectados; evite exceso de nitrógeno."
+  },
+  {
+    "question": "¿Cómo corregir pH ácido en el suelo?",
+    "answer": "Aplicar cal agrícola o dolomítica según análisis; incorporar y regar; repetir medición en 4–6 semanas."
+  },
+  {
+    "question": "¿Qué distancia de siembra uso en maíz?",
+    "answer": "Entre surcos 70–80 cm y entre plantas 20–25 cm; profundidad 3–5 cm; semilla sana; control temprano de malezas."
+  },
+  {
+    "question": "¿Cómo prevenir enfermedades fúngicas?",
+    "answer": "Mejorar ventilación, espaciar plantas, regar temprano, desinfectar herramientas, usar biocontrol (Trichoderma, Bacillus) de forma preventiva."
+  },
+  {
+    "question": "¿Cómo almacenar papa después de cosecha?",
+    "answer": "Curar en lugar ventilado y sombreado 10–14 días, luego almacenar fresco (7–10°C), seco y oscuro; evitar golpes y humedad."
+  },
+  {
+    "question": "¿Qué abono usar al inicio del cultivo?",
+    "answer": "Compost maduro y fertilizante inicial balanceado (p. ej., 10-30-10) al trasplante; ajustar según análisis de suelo."
+  },
+  {
+    "question": "¿Cómo controlar mosca blanca?",
+    "answer": "Trampas amarillas, eliminar hojas muy infestadas, jabón potásico/aceite en ataques leves, evitar insecticidas de amplio espectro para no eliminar benéficos."
+  }
+]

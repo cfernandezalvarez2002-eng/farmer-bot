@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farmer Bot</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-badge">🌿</div>
+      <h1>Farmer Bot</h1>
+      <p class="subtitle">Chatbot básico para consultas agrícolas</p>
+    </header>
+
+    <main class="card">
+      <div id="messages"></div>
+
+      <div class="suggestions">
+        <button data-q="¿Cómo siembro maíz?">Siembra de maíz</button>
+        <button data-q="¿Qué hago con pulgones en tomate?">Pulgón en tomate</button>
+        <button data-q="Mi suelo es ácido, ¿qué hago?">pH del suelo</button>
+        <button data-q="¿Cuándo regar el frijol?">Riego en frijol</button>
+      </div>
+
+      <div class="input-row">
+        <input id="msg" placeholder="Escribe tu pregunta…">
+        <button id="send" class="btn">Enviar</button>
+      </div>
+    </main>
+
+    <footer>
+      <small>Educativo. Verificar con técnico/a agropecuario/a si se requiere.</small>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
